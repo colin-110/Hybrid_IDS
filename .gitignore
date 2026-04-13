@@ -1,0 +1,76 @@
+# -------------------------
+# Python cache / bytecode
+# -------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+
+# -------------------------
+# Virtual Environment
+# -------------------------
+venv/
+.venv/
+env/
+ENV/
+
+# -------------------------
+# IDE / Editor
+# -------------------------
+.vscode/
+.idea/
+
+# -------------------------
+# Temp / OS files
+# -------------------------
+.tmp/
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+
+# -------------------------
+# Project Runtime Outputs
+# -------------------------
+logs/
+*.csv
+*.json
+
+# -------------------------
+# Trained Models / Artifacts
+# -------------------------
+models/
+*.pkl
+*.joblib
+*.sav
+*.model
+
+# -------------------------
+# Data / Large Files
+# -------------------------
+data/
+
+# -------------------------
+# Python testing / coverage
+# -------------------------
+.pytest_cache/
+.coverage
+htmlcov/
+
+# -------------------------
+# Build artifacts
+# -------------------------
+build/
+dist/
+*.egg-info/
+
+# -------------------------
+# Notebook checkpoints
+# -------------------------
+.ipynb_checkpoints/
+
+# -------------------------
+# Optional generated images
+# Keep if needed in repo.
+# Remove # if you want ignored.
+# -------------------------
+# confusion_matrix.png
